@@ -16,11 +16,11 @@
   <g transform="translate(25, 80)">
     <text x="0" y="0" class="stat">📦 Total Repositories: <tspan class="bold">44</tspan></text>
     <text x="0" y="30" class="stat">🗓️ Member Since: <tspan class="bold">January 22, 2024 at 15:54 UTC (21:24 IST)</tspan></text>
-    <text x="0" y="60" class="stat">🔥 Lifetime Commits: <tspan class="bold">12,238</tspan></text>
-    <text x="0" y="90" class="stat">✨ Total Contributions: <tspan class="bold">12,050</tspan></text>
-    <text x="0" y="120" class="stat">💾 Total Codebase Size: <tspan class="bold">221.5 MB</tspan></text>
+    <text x="0" y="60" class="stat">🔥 Lifetime Commits: <tspan class="bold">12,247</tspan></text>
+    <text x="0" y="90" class="stat">✨ Total Contributions: <tspan class="bold">12,059</tspan></text>
+    <text x="0" y="120" class="stat">💾 Total Codebase Size: <tspan class="bold">221.9 MB</tspan></text>
     
-    <text x="0" y="160" class="stat" fill="#79c0ff">💻 Lines of Code files Authored: <tspan class="bold" fill="#79c0ff">178,984,031</tspan></text>
+    <text x="0" y="160" class="stat" fill="#79c0ff">💻 Lines of Code files Authored: <tspan class="bold" fill="#79c0ff">178,984,531</tspan></text>
 
     <text x="0" y="200" class="stat">🏆 Comprehensive Language Breakdown</text>
     <g transform="translate(0, 220)">
@@ -28,13 +28,13 @@
             <rect x="0" y="0" width="520" height="12" rx="6" />
         </clipPath>
         <g clip-path="url(#bar-clip)">
-            <rect x="0" y="0" width="368.1042835879933" height="12" fill="#3178c6" />
-<rect x="368.1042835879933" y="0" width="58.13584991408116" height="12" fill="#e34c26" />
-<rect x="426.24013350207446" y="0" width="33.619280018112754" height="12" fill="#4F5D95" />
-<rect x="459.8594135201872" y="0" width="23.118737671416334" height="12" fill="#89e051" />
-<rect x="482.97815119160356" y="0" width="15.047836178906502" height="12" fill="#563d7c" />
-<rect x="498.02598737051005" y="0" width="12.247953751756098" height="12" fill="#f1e05a" />
-<rect x="510.27394112226614" y="0" width="9.315974512144198" height="12" fill="#3572A5" />
+            <rect x="0" y="0" width="368.2633326971381" height="12" fill="#3178c6" />
+<rect x="368.2633326971381" y="0" width="58.07497620837945" height="12" fill="#e34c26" />
+<rect x="426.3383089055175" y="0" width="33.584077468210225" height="12" fill="#4F5D95" />
+<rect x="459.92238637372776" y="0" width="23.094530177498463" height="12" fill="#89e051" />
+<rect x="483.01691655122625" y="0" width="15.032079678358974" height="12" fill="#563d7c" />
+<rect x="498.0489962295852" y="0" width="12.235128991591163" height="12" fill="#f1e05a" />
+<rect x="510.2841252211764" y="0" width="9.306219810155406" height="12" fill="#3572A5" />
 
         </g>
         <circle cx="5" cy="35" r="5" fill="#3178c6" />
@@ -60,5 +60,5 @@
   </g>
   <line x1="25" y1="430" x2="605" y2="430" stroke="#30363d" stroke-width="1" />
   <text x="25" y="455" class="fork-note">* This data excludes forks and includes all private activity</text>
-  <text x="605" y="455" class="fork-note" text-anchor="end">Last Updated: December 13, 2026 at 16:23 IST</text>
+  <text x="605" y="455" class="fork-note" text-anchor="end">Last Updated: December 14, 2026 at 17:09 IST</text>
 </svg>
